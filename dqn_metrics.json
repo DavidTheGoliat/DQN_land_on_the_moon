@@ -1,0 +1,34 @@
+{
+  "training": {
+    "total_episodes": 37506,
+    "convergence_episode": 2405,
+    "best_episode": 27193,
+    "best_reward": 324.3566772180078,
+    "final_avg_reward": 242.80901415821617,
+    "final_std_reward": 70.45272883066589,
+    "success_rate_all": 85.16770650029328,
+    "success_rate_final": 88.0,
+    "stability": 70.45272883066589,
+    "min_reward": -930.4299362393763,
+    "max_reward": 324.3566772180078,
+    "median_reward": 259.1292152183187
+  },
+  "evaluation": {
+    "n_episodes": 100,
+    "mean_reward": 240.39344850890495,
+    "std_reward": 67.42341437260414,
+    "min_reward": 0.9198957056800054,
+    "max_reward": 300.5126936031214,
+    "median_reward": 263.1302073205567,
+    "mean_episode_length": 309.88,
+    "std_episode_length": 231.59167860698278,
+    "success_count": 84,
+    "crash_count": 0,
+    "timeout_count": 16,
+    "success_rate": 84.0,
+    "crash_rate": 0.0,
+    "percentile_25": 244.38393843279505,
+    "percentile_75": 279.0572586550594
+  },
+  "timestamp": "2025-12-13 01:38:28"
+}
